@@ -64,6 +64,19 @@ ELEVENLABS_VOICE_MAP: dict[str, str] = {
     "bill": "FrS6cKLB1wg4WYgPa9GW",  # Wyatt - Seasoned Mentor (replaces expiring Bill)
     "nicole": "piTKgcLEGmPE4e6mEKli",
     "daniel": "fnYMz3F5gMEDGMWcH1ex",  # Finley - Articulate Anchor (replaces expiring Daniel)
+    # Official replacement names (defaults expire Dec 31, 2026)
+    "talia": "OZ0L6eISlOejga3XjDFt",
+    "baxter": "jSuBIjxMKhqIfb0wCK1F",
+    "eldrin": "6WwXjDDEMyNmFG95zycZ",
+    "kaelen": "10NkTYmU7tSz3Kkl3Lex",
+    "lawrence": "ktkP7Nsj67dw2zcplQYt",
+    "alicia": "BFd5oBc2DDna33pSi4Gf",
+    "maisie": "QtY3JBOUKEB5xzrRfOKc",
+    "caleb": "AaOhDHYJ1XLZk74lXhdE",
+    "sawyer": "8dEUmyPMdDdK91vboYih",
+    "florence": "22N9cF8z0o7y23njdyaY",
+    "wyatt": "FrS6cKLB1wg4WYgPa9GW",
+    "finley": "fnYMz3F5gMEDGMWcH1ex",
     "adam": "pNInz6obpgDQGcFmaJgB",
     "glinda": "z9fAnlkpzviPz146aGWa",
 }

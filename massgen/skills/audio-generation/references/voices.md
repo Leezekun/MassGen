@@ -13,33 +13,33 @@ ElevenLabs voice names are auto-resolved to UUIDs. Pass the display name (case-i
 | Domi | `AZnzlk1XvdvUeBnXmlld` | |
 | Dave | `CYw3kZ02Hs0563khs1Fj` | |
 | Fin | `D38z5RcWu1voky8WS1ja` | |
-| Sarah | `OZ0L6eISlOejga3XjDFt` | Clear, professional |
+| Sarah (Talia) | `OZ0L6eISlOejga3XjDFt` | Clear, professional (official replacement: Talia) |
 | Antoni | `ErXwobaYiN019PkySvjV` | |
 | Thomas | `GBv7mTt0atIp3Br8iCZE` | |
-| Charlie | `jSuBIjxMKhqIfb0wCK1F` | |
-| George | `6WwXjDDEMyNmFG95zycZ` | |
+| Charlie (Baxter) | `jSuBIjxMKhqIfb0wCK1F` | Official replacement: Baxter |
+| George (Eldrin) | `6WwXjDDEMyNmFG95zycZ` | Official replacement: Eldrin |
 | Emily | `LcfcDJNUP1GQjkzn1xUU` | Bright, energetic |
 | Elli | `MF3mGyEYCl7XYWbV9V6O` | |
 | Patrick | `ODq5zmih8GrVes37Dizd` | |
-| Harry | `10NkTYmU7tSz3Kkl3Lex` | |
-| Liam | `ktkP7Nsj67dw2zcplQYt` | |
+| Harry (Kaelen) | `10NkTYmU7tSz3Kkl3Lex` | Official replacement: Kaelen |
+| Liam (Lawrence) | `ktkP7Nsj67dw2zcplQYt` | Official replacement: Lawrence |
 | Dorothy | `ThT5KcBeYPX3keUQqHPh` | |
 | Josh | `TxGEqnHWrfWFTfGW9XjX` | Friendly male |
 | Arnold | `VR6AewLTigWG4xSOukaG` | |
 | Charlotte | `XB0fDUnXU5powFXDhCwa` | |
-| Alice | `BFd5oBc2DDna33pSi4Gf` | |
-| Matilda | `QtY3JBOUKEB5xzrRfOKc` | |
+| Alice (Alicia) | `BFd5oBc2DDna33pSi4Gf` | Official replacement: Alicia |
+| Matilda (Maisie) | `QtY3JBOUKEB5xzrRfOKc` | Official replacement: Maisie |
 | James | `ZQe5CZNOzWyzPSCn5a3c` | |
 | Michael | `flq6f7yk4E4fJM5XTYuZ` | |
 | Ethan | `g5CIjZEefAph4nQFvHAz` | |
-| Chris | `AaOhDHYJ1XLZk74lXhdE` | |
+| Chris (Caleb) | `AaOhDHYJ1XLZk74lXhdE` | Official replacement: Caleb |
 | Mimi | `zrHiDhphv9ZnVXBqCLjz` | |
-| Brian | `8dEUmyPMdDdK91vboYih` | |
+| Brian (Sawyer) | `8dEUmyPMdDdK91vboYih` | Official replacement: Sawyer |
 | Sam | `yoZ06aMxZJJ28mfd3POQ` | |
-| Lily | `22N9cF8z0o7y23njdyaY` | |
-| Bill | `FrS6cKLB1wg4WYgPa9GW` | |
+| Lily (Florence) | `22N9cF8z0o7y23njdyaY` | Official replacement: Florence |
+| Bill (Wyatt) | `FrS6cKLB1wg4WYgPa9GW` | Official replacement: Wyatt |
 | Nicole | `piTKgcLEGmPE4e6mEKli` | |
-| Daniel | `fnYMz3F5gMEDGMWcH1ex` | |
+| Daniel (Finley) | `fnYMz3F5gMEDGMWcH1ex` | Official replacement: Finley |
 | Adam | `pNInz6obpgDQGcFmaJgB` | Deep, authoritative |
 | Glinda | `z9fAnlkpzviPz146aGWa` | |
 
