@@ -37,33 +37,46 @@ ELEVENLABS_VOICE_MAP: dict[str, str] = {
     "domi": "AZnzlk1XvdvUeBnXmlld",
     "dave": "CYw3kZ02Hs0563khs1Fj",
     "fin": "D38z5RcWu1voky8WS1ja",
-    "sarah": "EXAVITQu4vr4xnSDxMaL",
+    "sarah": "OZ0L6eISlOejga3XjDFt",  # Talia - Warm Soft Guide (replaces expiring Sarah)
     "antoni": "ErXwobaYiN019PkySvjV",
     "thomas": "GBv7mTt0atIp3Br8iCZE",
-    "charlie": "IKne3meq5aSn9XLyUdCD",
-    "george": "JBFqnCBsd6RMkjVDRZzb",
+    "charlie": "jSuBIjxMKhqIfb0wCK1F",  # Baxter - Dry Calm Aussie (replaces expiring Charlie)
+    "george": "6WwXjDDEMyNmFG95zycZ",  # Eldrin - Crisp British Baritone (replaces expiring George)
     "emily": "LcfcDJNUP1GQjkzn1xUU",
     "elli": "MF3mGyEYCl7XYWbV9V6O",
     "patrick": "ODq5zmih8GrVes37Dizd",
-    "harry": "SOYHLrjzK2X1ezoPC6cr",
-    "liam": "TX3LPaxmHKxFdv7VOQHJ",
+    "harry": "10NkTYmU7tSz3Kkl3Lex",  # Kaelen - Amateur Warrior (replaces expiring Harry)
+    "liam": "ktkP7Nsj67dw2zcplQYt",  # Lawrence - Bright and Informative (replaces expiring Liam)
     "dorothy": "ThT5KcBeYPX3keUQqHPh",
     "josh": "TxGEqnHWrfWFTfGW9XjX",
     "arnold": "VR6AewLTigWG4xSOukaG",
     "charlotte": "XB0fDUnXU5powFXDhCwa",
-    "alice": "Xb7hH8MSUJpSbSDYk0k2",
-    "matilda": "XrExE9yKIg1WjnnlVkGX",
+    "alice": "BFd5oBc2DDna33pSi4Gf",  # Alicia - Polished Global Anchor (replaces expiring Alice)
+    "matilda": "QtY3JBOUKEB5xzrRfOKc",  # Maisie - Friendly Casual Neighbor (replaces expiring Matilda)
     "james": "ZQe5CZNOzWyzPSCn5a3c",
     "michael": "flq6f7yk4E4fJM5XTYuZ",
     "ethan": "g5CIjZEefAph4nQFvHAz",
-    "chris": "iP95p4xoKVk53GoZ742B",
+    "chris": "AaOhDHYJ1XLZk74lXhdE",  # Caleb - Trusted Guide (replaces expiring Chris)
     "mimi": "zrHiDhphv9ZnVXBqCLjz",
-    "brian": "nPczCjzI2devNBz1zQrb",
+    "brian": "8dEUmyPMdDdK91vboYih",  # Sawyer - Midnight Storyteller (replaces expiring Brian)
     "sam": "yoZ06aMxZJJ28mfd3POQ",
-    "lily": "pFZP5JQG7iQjIQuC4Bku",
-    "bill": "pqHfZKP75CvOlQylNhV4",
+    "lily": "22N9cF8z0o7y23njdyaY",  # Florence - Atmospheric Storyteller (replaces expiring Lily)
+    "bill": "FrS6cKLB1wg4WYgPa9GW",  # Wyatt - Seasoned Mentor (replaces expiring Bill)
     "nicole": "piTKgcLEGmPE4e6mEKli",
-    "daniel": "onwK4e9ZLuTAKqWW03F9",
+    "daniel": "fnYMz3F5gMEDGMWcH1ex",  # Finley - Articulate Anchor (replaces expiring Daniel)
+    # Official replacement names (defaults expire Dec 31, 2026)
+    "talia": "OZ0L6eISlOejga3XjDFt",
+    "baxter": "jSuBIjxMKhqIfb0wCK1F",
+    "eldrin": "6WwXjDDEMyNmFG95zycZ",
+    "kaelen": "10NkTYmU7tSz3Kkl3Lex",
+    "lawrence": "ktkP7Nsj67dw2zcplQYt",
+    "alicia": "BFd5oBc2DDna33pSi4Gf",
+    "maisie": "QtY3JBOUKEB5xzrRfOKc",
+    "caleb": "AaOhDHYJ1XLZk74lXhdE",
+    "sawyer": "8dEUmyPMdDdK91vboYih",
+    "florence": "22N9cF8z0o7y23njdyaY",
+    "wyatt": "FrS6cKLB1wg4WYgPa9GW",
+    "finley": "fnYMz3F5gMEDGMWcH1ex",
     "adam": "pNInz6obpgDQGcFmaJgB",
     "glinda": "z9fAnlkpzviPz146aGWa",
 }
