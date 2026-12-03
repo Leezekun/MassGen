@@ -13,33 +13,33 @@ ElevenLabs voice names are auto-resolved to UUIDs. Pass the display name (case-i
 | Domi | `AZnzlk1XvdvUeBnXmlld` | |
 | Dave | `CYw3kZ02Hs0563khs1Fj` | |
 | Fin | `D38z5RcWu1voky8WS1ja` | |
-| Sarah | `EXAVITQu4vr4xnSDxMaL` | Clear, professional |
+| Sarah | `OZ0L6eISlOejga3XjDFt` | Clear, professional |
 | Antoni | `ErXwobaYiN019PkySvjV` | |
 | Thomas | `GBv7mTt0atIp3Br8iCZE` | |
-| Charlie | `IKne3meq5aSn9XLyUdCD` | |
-| George | `JBFqnCBsd6RMkjVDRZzb` | |
+| Charlie | `jSuBIjxMKhqIfb0wCK1F` | |
+| George | `6WwXjDDEMyNmFG95zycZ` | |
 | Emily | `LcfcDJNUP1GQjkzn1xUU` | Bright, energetic |
 | Elli | `MF3mGyEYCl7XYWbV9V6O` | |
 | Patrick | `ODq5zmih8GrVes37Dizd` | |
-| Harry | `SOYHLrjzK2X1ezoPC6cr` | |
-| Liam | `TX3LPaxmHKxFdv7VOQHJ` | |
+| Harry | `10NkTYmU7tSz3Kkl3Lex` | |
+| Liam | `ktkP7Nsj67dw2zcplQYt` | |
 | Dorothy | `ThT5KcBeYPX3keUQqHPh` | |
 | Josh | `TxGEqnHWrfWFTfGW9XjX` | Friendly male |
 | Arnold | `VR6AewLTigWG4xSOukaG` | |
 | Charlotte | `XB0fDUnXU5powFXDhCwa` | |
-| Alice | `Xb7hH8MSUJpSbSDYk0k2` | |
-| Matilda | `XrExE9yKIg1WjnnlVkGX` | |
+| Alice | `BFd5oBc2DDna33pSi4Gf` | |
+| Matilda | `QtY3JBOUKEB5xzrRfOKc` | |
 | James | `ZQe5CZNOzWyzPSCn5a3c` | |
 | Michael | `flq6f7yk4E4fJM5XTYuZ` | |
 | Ethan | `g5CIjZEefAph4nQFvHAz` | |
-| Chris | `iP95p4xoKVk53GoZ742B` | |
+| Chris | `AaOhDHYJ1XLZk74lXhdE` | |
 | Mimi | `zrHiDhphv9ZnVXBqCLjz` | |
-| Brian | `nPczCjzI2devNBz1zQrb` | |
+| Brian | `8dEUmyPMdDdK91vboYih` | |
 | Sam | `yoZ06aMxZJJ28mfd3POQ` | |
-| Lily | `pFZP5JQG7iQjIQuC4Bku` | |
-| Bill | `pqHfZKP75CvOlQylNhV4` | |
+| Lily | `22N9cF8z0o7y23njdyaY` | |
+| Bill | `FrS6cKLB1wg4WYgPa9GW` | |
 | Nicole | `piTKgcLEGmPE4e6mEKli` | |
-| Daniel | `onwK4e9ZLuTAKqWW03F9` | |
+| Daniel | `fnYMz3F5gMEDGMWcH1ex` | |
 | Adam | `pNInz6obpgDQGcFmaJgB` | Deep, authoritative |
 | Glinda | `z9fAnlkpzviPz146aGWa` | |
 
